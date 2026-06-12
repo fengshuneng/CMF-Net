@@ -1,0 +1,23 @@
+# CMF-Net runtime/training dependencies.
+# The repository contains a modified local ultralytics package under
+# ultralytics-yolo11-main/, so do not install the PyPI "ultralytics" package
+# as a replacement for this source tree.
+
+torch>=1.8.0
+torchvision>=0.9.0
+numpy>=1.23.0
+matplotlib>=3.3.0
+opencv-python>=4.6.0
+pillow>=7.1.2
+pyyaml>=5.3.1
+requests>=2.23.0
+scipy>=1.4.1
+tqdm>=4.64.0
+psutil
+py-cpuinfo
+pandas>=1.1.4
+seaborn>=0.11.0
+ultralytics-thop>=2.0.0
+timm>=1.0.0
+einops>=0.7.0
+albumentations>=1.4.0

@@ -1,0 +1,47 @@
+# Local environments
+YOLOMM/
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Training, inference, and profiling outputs
+runs/
+wandb/
+ResTest/
+result/
+results/
+*.log
+
+# Large model artifacts and exports
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.tflite
+*.pb
+*.mlpackage/
+*.npy
+*.npz
+
+# Local datasets
+PTC_data/
+PTC_YOLO_Prior/
+Magnetic-tile-defect-yolo/
+new_VOC1/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
